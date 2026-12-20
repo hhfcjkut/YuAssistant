@@ -35,7 +35,7 @@
 
 ## Releases
 
-加密安装包在 Releases：最新 `v1.0.0-locked`。
+加密安装包在 Releases：最新 `v1.1.0-locked`。
 
 ---
 
@@ -48,3 +48,9 @@
 - [界面分工](docs/ui-screens.md)
 - [数据模型](docs/data-model.md)
 - [通用接口](docs/interfaces.md)
+
+---
+
+## 贡献者
+
+- **ZJBlove**：四服务器选择（雨课堂 / 长江雨课堂 / 黄河雨课堂 / 荷塘雨课堂，PR #1）。
