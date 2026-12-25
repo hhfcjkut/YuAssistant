@@ -6,10 +6,10 @@
 | --- | --- |
 | 包名 | v2 起为 `com.tianluoshan.yktassista2`（旧版 `com.tianluoshan.yktassistant`） |
 | 应用名 | 雨助手(全服版) |
-| 版本 | 1.4.3（versionCode 25） |
+| 版本 | versionName 2.0.0（versionCode 28） |
 | 语言/平台 | Java / Android |
 | DEX 数量 | 1 |
-| 顶层类 | 含内部类/匿名类共 276 个 |
+| 顶层类 | 含内部类/匿名类共 284 个 |
 | 代码包 | 主要位于 `com.tianluoshan.yktassista2`（旧版为 `com.tianluoshan.yktassistant`） |
 
 ## 权限

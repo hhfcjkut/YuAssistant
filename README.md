@@ -13,6 +13,8 @@
 
 ---
 
+- 原生视频播放 / 后台播放（v2.0.1）
+
 ## 版本说明
 
 - v2 起包名变更为 `com.tianluoshan.yktassista2`，应用名「雨助手(全服版)」，可与旧版并存安装。
@@ -41,7 +43,7 @@
 
 ## Releases
 
-加密安装包在 Releases：最新 `v2.0.0-locked`。
+加密安装包在 Releases：最新 `v2.0.1-locked`。
 
 ---
 
